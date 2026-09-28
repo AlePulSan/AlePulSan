@@ -18,7 +18,7 @@ Learning and researching AI Engineering and MLOps.
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/AlePulSan/quant_inference_engine">Zero-Copy Quant Inference Engine</a></b><br><br>
-      A low-latency high-frequency inference engine bridging C++ and Python via Zero-Copy IPC memory mapping. Strictly decouples offline MLOps and vectorization from bare-metal ONNX tensor execution, avoiding disk and network I/O overhead.<br><br>
+      Hybrid HFT architecture. Python handles massive data vectorization and MLOps, while a C++ engine runs ONNX inference on a dedicated CPU thread. They communicate via Zero-Copy IPC (shared RAM) to completely bypass network and disk I/O latency.<br><br>
       <i>C++ • Python • ONNX Runtime • IPC (Memory Mapping) • MLOps</i>
     </td>
     <td width="50%" valign="top">

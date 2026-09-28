@@ -17,6 +17,18 @@ Learning and researching AI Engineering and MLOps.
 <table bordercolor="#30363d">
   <tr>
     <td width="50%" valign="top">
+      <b><a href="https://github.com/AlePulSan/quant_inference_engine">Zero-Copy Quant Inference Engine</a></b><br><br>
+      A low-latency high-frequency inference engine bridging C++ and Python via Zero-Copy IPC memory mapping. Strictly decouples offline MLOps and vectorization from bare-metal ONNX tensor execution, avoiding disk and network I/O overhead.<br><br>
+      <i>C++ • Python • ONNX Runtime • IPC (Memory Mapping) • MLOps</i>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AlePulSan/quant_inference_engine">
+        <img src="https://raw.githubusercontent.com/AlePulSan/quant_inference_engine/main/assets/hft_engine.png" width="100%" alt="Quant Engine Execution">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <b><a href="https://github.com/AlePulSan/concurrent_quant_rag">Concurrent Quant RAG Engine</a></b><br><br>
       An asynchronous RAG engine built for quantitative extraction of financial documents. Strictly decouples narrative semantic search (FAISS) from hard numerical extraction to eliminate LLM hallucinations and mathematical errors.<br><br>
       <i>Python • FAISS • Ollama • Streamlit • Asyncio</i>

@@ -17,13 +17,13 @@ Learning and researching AI Engineering and MLOps.
 <table bordercolor="#30363d">
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/AlePulSan/quant_inference_engine">Zero-Copy Quant Inference Engine</a></b><br><br>
-      Hybrid HFT architecture. Python handles massive data vectorization and MLOps, while a C++ engine runs ONNX inference on a dedicated CPU thread. They communicate via Zero-Copy IPC (shared RAM) to completely bypass network and disk I/O latency.<br><br>
-      <i>C++ • Python • ONNX Runtime • IPC (Memory Mapping) • MLOps</i>
+      <b><a href="https://github.com/AlePulSan/hft-ipc-bridge">hft-ipc-bridge</a></b><br><br>
+      Low-level HFT pipeline separating logic from execution. Python handles the heavy ML vectorization and writes live market data to a Windows shared memory block (mmap). A static C++ binary reads the RAM and executes ONNX predictions on a single CPU thread to kill I/O latency.<br><br>
+      <i>C++ • Python • ONNX • Shared Memory (IPC) • XGBoost</i>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/AlePulSan/quant_inference_engine">
-        <img src="https://raw.githubusercontent.com/AlePulSan/quant_inference_engine/main/assets/hft_engine.png" width="100%" alt="Quant Engine Execution">
+      <a href="https://github.com/AlePulSan/hft-ipc-bridge">
+        <img src="https://raw.githubusercontent.com/AlePulSan/hft-ipc-bridge/main/assets/hft_engine.png" width="100%" alt="HFT IPC Bridge Execution">
       </a>
     </td>
   </tr>

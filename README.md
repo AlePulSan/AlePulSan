@@ -1,16 +1,16 @@
 # Alejandro Pulido Sánchez
 
-**Computer Engineer | AI & ML | Software Validation**
+**Computer Engineer | AI, ML & Computer Vision | FOTA & Software Validation**
 
-My professional experience is in embedded software validation and data engineering. My primary technical interest and current focus is transitioning into Artificial Intelligence and Machine Learning infrastructure.
+My professional experience spans automotive firmware/software validation (FOTA, HIL, CI/CD) and data engineering. I hold a B.Sc. in Computer Engineering (Computing specialization) and I am currently focused on transitioning into Artificial Intelligence, Machine Learning, and Computer Vision roles.
 
 ### Tech Stack
-* **Languages:** Python, C, SQL, Bash.
-* **AI & Data:** TensorFlow, Keras, Scikit-learn, Pandas, NumPy, Snowflake, LangChain, PromptFlow, FAISS, Ollama.
-* **Systems & Tools:** Linux, Git, GitLab CI/CD, CAN Bus, Automated Testing.
+* **Languages:** Python, C++, C, SQL, Bash.
+* **AI & Data:** PyTorch (CUDA), OpenCV, ONNX, Scikit-learn, Pandas, NumPy, FAISS, Ollama, LangChain, Snowflake.
+* **Systems & Tools:** Linux, Git, GitLab CI/CD, ADB, CAN Bus, Automated Testing.
 
 ### Current Focus
-Learning and researching AI Engineering and MLOps.
+Building applied AI/ML, computer vision, and low-latency inference systems.
 
 ### Featured Projects
 
@@ -18,7 +18,7 @@ Learning and researching AI Engineering and MLOps.
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/AlePulSan/hft-ipc-bridge">hft-ipc-bridge</a></b><br><br>
-      Low-level HFT pipeline separating logic from execution. Python handles the heavy ML vectorization and writes live market data to a Windows shared memory block (mmap). A static C++ binary reads the RAM and executes ONNX predictions on a single CPU thread to kill I/O latency.<br><br>
+      Low-level HFT pipeline separating logic from execution. Python handles the ML vectorization and writes live market data to a Windows shared memory block (mmap). A static C++ binary reads the RAM and executes ONNX predictions on a single CPU thread to minimize I/O latency.<br><br>
       <i>C++ • Python • ONNX • Shared Memory (IPC) • XGBoost</i>
     </td>
     <td width="50%" valign="top">
@@ -30,7 +30,7 @@ Learning and researching AI Engineering and MLOps.
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/AlePulSan/concurrent_quant_rag">Concurrent Quant RAG Engine</a></b><br><br>
-      An asynchronous RAG engine built for quantitative extraction of financial documents. Strictly decouples narrative semantic search (FAISS) from hard numerical extraction to eliminate LLM hallucinations and mathematical errors.<br><br>
+      An asynchronous RAG engine built for quantitative extraction of financial documents. Strictly decouples narrative semantic search (FAISS) from hard numerical extraction to ground responses and reduce LLM hallucinations.<br><br>
       <i>Python • FAISS • Ollama • Streamlit • Asyncio</i>
     </td>
     <td width="50%" valign="top">
@@ -41,9 +41,9 @@ Learning and researching AI Engineering and MLOps.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/AlePulSan/JellyFlow-engine">JellyFlow Engine</a></b><br><br>
+      <b><a href="https://github.com/AlePulSan/JellyFlow-engine">Real-Time Physics Simulator (JellyFlow)</a></b><br><br>
       A hybrid computer vision engine built to simulate optical fluid physics and real-time refraction. Strictly decouples OpenCV's CPU processing from heavy tensor math handled by PyTorch/CUDA.<br><br>
-      <i>Python • PyTorch • OpenCV</i>
+      <i>Python • PyTorch (CUDA) • OpenCV</i>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AlePulSan/JellyFlow-engine">
@@ -54,7 +54,7 @@ Learning and researching AI Engineering and MLOps.
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/AlePulSan/Data-Mining-Systems">Data-Mining-Systems</a></b><br><br>
-      Technical repository focused on data mining and machine learning engineering. Features technical implementations of fundamental algorithms, modular processing pipelines, density-based clustering, and convolutional architectures.<br><br>
+      Technical repository focused on data mining and machine learning engineering. Features implementations of fundamental algorithms, modular processing pipelines, density-based clustering, and convolutional architectures.<br><br>
       <i>Python • Scikit-Learn • PyTorch • Pandas</i>
     </td>
     <td width="50%" valign="top">
